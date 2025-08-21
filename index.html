@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voter Check Portal</title>
+  <link rel="stylesheet" href="vtt.css">
+</head>
+<body>
+  <div class="box">
+    <h1>Check Your Voting Eligibility</h1>
+    <p>Enter your details below to find out if you can vote:</p>
+    <input type="text" id="username" placeholder="Your full name">
+    <input type="number" id="userage" placeholder="Your age" min="0">
+    <button onclick="verifyVote()">Verify</button>
+    <h3>Note: Chelsea fans are not allowed to vote!</h3>
+    <div id="output"></div>
+  </div>
+
+  <script src="vtt.js"></script>
+</body>
+</html>
